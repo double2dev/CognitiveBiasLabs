@@ -1,0 +1,44 @@
+[
+  {
+    "id": "dunning-kruger-effect",
+    "name": "Dunning-Kruger Effect",
+    "category": "Self-assessment bias",
+    "description": "A cognitive bias in which people with limited competence in a particular domain overestimate their abilities.",
+    "example": "A beginner investor who makes a few successful trades during a bull market and suddenly believes they are a financial genius."
+  },
+  {
+    "id": "confirmation-bias",
+    "name": "Confirmation Bias",
+    "category": "Information processing bias",
+    "description": "The tendency to search for, interpret, favor, and recall information in a way that confirms or supports one's prior beliefs or values.",
+    "example": "Reading only news articles from sources that align with your political views while dismissing opposing viewpoints as 'fake news'."
+  },
+  {
+    "id": "anchoring-effect",
+    "name": "Anchoring Effect",
+    "category": "Decision-making bias",
+    "description": "A cognitive bias where an individual depends too heavily on an initial piece of information offered (considered to be the 'anchor') when making decisions.",
+    "example": "Seeing a shirt priced at $100 marked down to $50 and thinking it's a great deal, even if the shirt is only worth $20."
+  },
+  {
+    "id": "survivorship-bias",
+    "name": "Survivorship Bias",
+    "category": "Selection bias",
+    "description": "The logical error of concentrating on the people or things that made it past some selection process and overlooking those that did not, typically because of their lack of visibility.",
+    "example": "Assuming that dropping out of college guarantees billionaire status because Steve Jobs and Bill Gates did, ignoring the millions of dropouts who did not."
+  },
+  {
+    "id": "sunk-cost-fallacy",
+    "name": "Sunk Cost Fallacy",
+    "category": "Behavioral economics",
+    "description": "The phenomenon whereby a person is reluctant to abandon a strategy or course of action because they have invested heavily in it, even when it is clear that abandonment would be more beneficial.",
+    "example": "Continuing to watch a terrible movie at the theater just because you already paid for the ticket."
+  },
+  {
+    "id": "availability-heuristic",
+    "name": "Availability Heuristic",
+    "category": "Memory bias",
+    "description": "A mental shortcut that relies on immediate examples that come to a given person's mind when evaluating a specific topic, concept, method or decision.",
+    "example": "Fearing a shark attack at the beach because you recently watched a news report about one, even though the statistical probability is extremely low."
+  }
+]
